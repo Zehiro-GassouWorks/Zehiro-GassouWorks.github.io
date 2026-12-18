@@ -25,6 +25,15 @@ a{color:var(--cyan);text-decoration:none}a:hover{text-decoration:underline}
 footer{text-align:center;color:var(--muted);padding:32px;font-size:.9rem;letter-spacing:.1em}
 .mv-embed{position:relative;width:100%;aspect-ratio:16/9;margin:8px 0 24px;background:#000;border:1px solid var(--line)}
 .mv-embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.note-list{display:grid;gap:14px}
+.note-card{display:flex;gap:18px;align-items:center;padding:14px;border:1px solid var(--line);border-radius:4px;background:rgba(34,211,238,.04);color:var(--text)}
+.note-card:hover{text-decoration:none;border-color:var(--cyan)}
+.note-thumb{width:128px;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--line);flex:none}
+.note-body{display:grid;gap:2px;min-width:0}
+.note-date{color:var(--muted);font-size:.85rem;letter-spacing:.12em}
+.note-title{font-weight:700;line-height:1.6}
+.note-more{margin-top:16px}
+@media(max-width:560px){.note-card{gap:12px;padding:10px}.note-thumb{width:96px}}
 img{-webkit-user-drag:none;user-select:none;-webkit-touch-callout:none}
 </style>
 </head>
@@ -47,6 +56,7 @@ img{-webkit-user-drag:none;user-select:none;-webkit-touch-callout:none}
 <div class="links">
 <a target="_blank" rel="noopener" href="https://youtube.com/@gassouworks">YouTube</a>
 <a target="_blank" rel="noopener" href="https://x.com/Zehiro_GW">X（@Zehiro_GW）</a>
+<a target="_blank" rel="noopener" href="https://note.com/zehiro">note</a>
 </div>
 </section>
 <section>
@@ -66,6 +76,17 @@ img{-webkit-user-drag:none;user-select:none;-webkit-touch-callout:none}
 <p>声優活動のご依頼を受け付けています。</p>
 <p>ボイスサンプルとご依頼はこちらからどうぞ。</p>
 <p><a target="_blank" rel="noopener" href="https://iikoe.org/actor_page/5736">iikoe Zehiroマイページ</a></p>
+</section>
+<section>
+<h2>NOTE</h2>
+<div class="note-list">
+<!-- NOTE_FEED_START -->
+<a class="note-card" target="_blank" rel="noopener" href="https://note.com/zehiro/n/n1b6b65690e73"><span class="note-body"><span class="note-date">2026.11.26</span><span class="note-title">郷愁とは精神的帰属の喪失である</span></span></a>
+<a class="note-card" target="_blank" rel="noopener" href="https://note.com/zehiro/n/n93b16ede2b56"><span class="note-body"><span class="note-date">2026.10.17</span><span class="note-title">さよならだけが人生でも、また来る春は同じ春ではない</span></span></a>
+<a class="note-card" target="_blank" rel="noopener" href="https://note.com/zehiro/n/nef57731731e7"><span class="note-body"><span class="note-date">2026.08.27</span><span class="note-title">やはり己から溢れ出る思想を文章という形でしたためることは大事である</span></span></a>
+<!-- NOTE_FEED_END -->
+</div>
+<p class="note-more"><a target="_blank" rel="noopener" href="https://note.com/zehiro">noteで記事一覧を見る</a></p>
 </section>
 <section>
 <h2>NEWS</h2>
